@@ -1,0 +1,5 @@
+{
+  "name": "CS2 战术大师",
+  "description": "A high-end tactical advisor for CS2 players that provides map-specific strategies and team-strength-based win conditions using Gemini 3 Pro and Google Search.",
+  "requestFramePermissions": []
+}
